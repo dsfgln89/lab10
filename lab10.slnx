@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StaticLibIndexers/StaticLibIndexers.vcxproj" Id="54de37d4-aa8f-417a-bdd5-76082e66062d" />
+  <Project Path="StaticLibMatrix/StaticLibMatrix.vcxproj" Id="94f487e6-fd33-4104-b4bb-aedb6949145f" />
+  <Project Path="UnitTestIndexers/UnitTestIndexers.vcxproj" />
+  <Project Path="UnitTestMatrix/UnitTestMatrix.vcxproj" />
+</Solution>
